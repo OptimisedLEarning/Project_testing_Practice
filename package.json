@@ -1,0 +1,21 @@
+{
+  "name": "project_testing_practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "test.test.js",
+  "scripts": {
+    
+    "test":"jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OptimisedLEarning/Project_testing_Practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OptimisedLEarning/Project_testing_Practice/issues"
+  },
+  "homepage": "https://github.com/OptimisedLEarning/Project_testing_Practice#readme"
+}
